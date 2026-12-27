@@ -1,0 +1,11 @@
+name: React Native CI
+
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: My first GitHub Action
+        run: echo "Hello React Native CI"
